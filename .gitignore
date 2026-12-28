@@ -39,3 +39,9 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# project docs & assets
+/chapters/
+/project-docs/
+/prompts/
+/screenshot/
